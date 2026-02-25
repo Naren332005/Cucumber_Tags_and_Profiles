@@ -1,0 +1,14 @@
+-------------------------------------------------------------------------------
+Test set: com.mphasis.runner.Group2CucumberTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 52.72 s <<< FAILURE! -- in com.mphasis.runner.Group2CucumberTest
+com.mphasis.runner.Group2CucumberTest.runScenario["Smoke login title check", "Tag filtering and profile-based execution demo"](1) -- Time elapsed: 18.27 s <<< FAILURE!
+java.lang.AssertionError: Page title mismatch expected [The Internet] but found []
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.mphasis.steps.Group2TagSteps.the_page_title_should_be(Group2TagSteps.java:49)
+	at ✽.the page title should be "The Internet"(file:///C:/Users/narendrakumar.kumar/Desktop/Mphasis%20training%20project/Cucumber_Tags_and_Profiles/src/test/resources/features/Group2/tags/tag_filter_demo.feature:7)
+

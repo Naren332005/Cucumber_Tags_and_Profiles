@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-23T15:32:15 IST" name="Cucumber TestNG Suite" finished-at="2026-02-23T15:33:05 IST" duration-ms="50436">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@3c947bc5]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-02-23T15:32:15 IST" name="Group1 Runner" finished-at="2026-02-23T15:33:05 IST" duration-ms="50436">
+      <class name="com.mphasis.runner.Group2CucumberTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@3c947bc5]" started-at="2026-02-23T15:32:15 IST" name="setUpClass" finished-at="2026-02-23T15:32:15 IST" duration-ms="625" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@68b366e2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@3c947bc5]" started-at="2026-02-23T15:32:15 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T15:32:28 IST" duration-ms="12294" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Smoke login title check"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tag filtering and profile-based execution demo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@3c947bc5]" started-at="2026-02-23T15:32:28 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T15:32:40 IST" duration-ms="11852" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Regression dropdown title check"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tag filtering and profile-based execution demo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@3c947bc5]" started-at="2026-02-23T15:32:40 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T15:32:51 IST" duration-ms="11708" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Shared scenario visible in smoke and regression"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tag filtering and profile-based execution demo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@3c947bc5]" started-at="2026-02-23T15:32:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T15:33:05 IST" duration-ms="13778" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["This scenario should be skipped by default"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tag filtering and profile-based execution demo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.mphasis.runner.Group2CucumberTest@3c947bc5]" started-at="2026-02-23T15:33:05 IST" name="tearDownClass" finished-at="2026-02-23T15:33:05 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.mphasis.runner.Group2CucumberTest -->
+    </test> <!-- Group1 Runner -->
+  </suite> <!-- Cucumber TestNG Suite -->
+</testng-results>

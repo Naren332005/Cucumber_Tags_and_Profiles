@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="3" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-23T15:32:29 IST" name="Surefire suite" finished-at="2026-02-23T15:33:21 IST" duration-ms="51738">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@294425a7]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-02-23T15:32:29 IST" name="Surefire test" finished-at="2026-02-23T15:33:21 IST" duration-ms="51738">
+      <class name="com.mphasis.runner.Group2CucumberTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@294425a7]" started-at="2026-02-23T15:32:29 IST" name="setUpClass" finished-at="2026-02-23T15:32:31 IST" duration-ms="1172" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@2b4b96a4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@294425a7]" started-at="2026-02-23T15:32:31 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T15:32:49 IST" duration-ms="18264" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Smoke login title check"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tag filtering and profile-based execution demo"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Page title mismatch expected [The Internet] but found []]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Page title mismatch expected [The Internet] but found []
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.mphasis.steps.Group2TagSteps.the_page_title_should_be(Group2TagSteps.java:49)
+at ✽.the page title should be "The Internet"(file:///C:/Users/narendrakumar.kumar/Desktop/Mphasis%20training%20project/Cucumber_Tags_and_Profiles/src/test/resources/features/Group2/tags/tag_filter_demo.feature:7)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@294425a7]" started-at="2026-02-23T15:32:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T15:33:00 IST" duration-ms="11200" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Regression dropdown title check"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tag filtering and profile-based execution demo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@294425a7]" started-at="2026-02-23T15:33:00 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T15:33:10 IST" duration-ms="10391" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Shared scenario visible in smoke and regression"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tag filtering and profile-based execution demo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.mphasis.runner.Group2CucumberTest@294425a7]" started-at="2026-02-23T15:33:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T15:33:21 IST" duration-ms="10485" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["This scenario should be skipped by default"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tag filtering and profile-based execution demo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.mphasis.runner.Group2CucumberTest@294425a7]" started-at="2026-02-23T15:33:21 IST" name="tearDownClass" finished-at="2026-02-23T15:33:21 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.mphasis.runner.Group2CucumberTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
